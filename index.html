@@ -4,6 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mr3D Product Cards</title>
+  <script>
+    if (new URLSearchParams(window.location.search).get('bg') === 'black') {
+      document.documentElement.style.backgroundColor = '#000000';
+    }
+  </script>
   <style>
     * { box-sizing: border-box; }
     html, body { background: transparent; }
